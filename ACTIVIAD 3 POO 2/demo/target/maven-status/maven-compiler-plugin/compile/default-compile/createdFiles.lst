@@ -1,0 +1,6 @@
+com\example\demo\DemoApplication.class
+com\example\demo\model\ProductoMenu.class
+com\example\demo\model\Personalizable.class
+com\example\demo\model\Bebida.class
+com\example\demo\Controller\MenuController.class
+com\example\demo\model\Hamburguesa.class

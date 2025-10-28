@@ -1,0 +1,66 @@
+/* Fondo general */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #ffaf40, #ff6b6b);
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Contenedor principal */
+.container {
+    max-width: 800px;
+    margin: 60px auto;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    padding: 30px 40px;
+    text-align: center;
+}
+
+/* Título */
+h1 {
+    font-size: 2em;
+    margin-bottom: 30px;
+    color: #ff6b00;
+}
+
+/* Tabla */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+th, td {
+    border-bottom: 2px solid #f0f0f0;
+    padding: 12px 8px;
+    text-align: center;
+}
+
+th {
+    background: #ff6b00;
+    color: white;
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: #fff3e0;
+    transition: 0.3s ease;
+}
+
+/* Total */
+.total {
+    font-size: 1.2em;
+    font-weight: bold;
+    background: #ffecd2;
+    border-radius: 10px;
+    padding: 12px;
+    display: inline-block;
+    color: #444;
+}
+
+.total span {
+    color: #e85d04;
+    font-weight: 700;
+}

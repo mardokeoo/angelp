@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Menú de Comida Rápida</title>
+    <style>
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #ffcb74, #ff7b54);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 800px;
+            background: #fff;
+            margin: 60px auto;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            text-align: center;
+            animation: fadeIn 0.8s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            color: #ff7b54;
+            margin-bottom: 25px;
+            font-size: 2em;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 1.1em;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            border-bottom: 2px solid #f4f4f4;
+        }
+
+        th {
+            background-color: #ffb26b;
+            color: white;
+            font-weight: bold;
+        }
+
+        tr:hover {
+            background-color: #ffe8cc;
+            transition: 0.3s;
+        }
+
+        .total {
+            margin-top: 20px;
+            font-size: 1.2em;
+            font-weight: bold;
+            color: #333;
+            background: #ffb26b;
+            display: inline-block;
+            padding: 10px 20px;
+            border-radius: 10px;
+        }
+
+        span {
+            color: #fff;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <h1>🍔 Menú de Comida Rápida</h1>
+    <table>
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Producto</th>
+                <th>Precio Base</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr th:each="entry : ${menu}">
+                <td th:text="${entry.key}"></td>
+                <td th:text="${entry.value.nombre}"></td>
+                <td th:text="${entry.value.precioBase}"></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="total">
+        Total estimado: <span th:text="${total}"></span> $
+    </div>
+</div>
+</body>
+</html>
